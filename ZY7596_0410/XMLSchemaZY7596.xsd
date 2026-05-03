@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           elementFormDefault="qualified">
+
+    <!-- Étterem kód típus: E + 3 számjegy -->
+    <xs:simpleType name="EkodTipus">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="E[0-9]{3}"/>
+        </xs:restriction>
+    </xs:simpleType>
+    <!-- ====== -->
+
+    <!-- Főszakács kód típus: F + 3 számjegy -->
+    <xs:simpleType name="FkodTipus">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="F[0-9]{3}"/>
+        </xs:restriction>
+    </xs:simpleType>
+    <!-- ====== -->
+
+    <!-- Szakács kód típus: F + 3 számjegy -->
+    <xs:simpleType name="SZkodTipus">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="SZ[0-9]{3}"/>
+        </xs:restriction>
+    </xs:simpleType>
+    <!-- ====== -->
+
+    <!-- Gyakornok kód típus: F + 3 számjegy -->
+    <xs:simpleType name="GYkodTipus">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="GY[0-9]{3}"/>
+        </xs:restriction>
+    </xs:simpleType>
+    <!-- ====== -->
+
+    <!-- Vendég kód típus: F + 3 számjegy -->
+    <xs:simpleType name="VkodTipus">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="V[0-9]{3}"/>
+        </xs:restriction>
+    </xs:simpleType>
+    <!-- ====== -->
+
+    <!-- Csillag típus: 1-5 -->
+    <xs:simpleType name="CsillagTipus">
+        <xs:restriction base="xs:int">
+            <xs:minInclusive value="1"/>
+            <xs:maxInclusive value="5"/>
+        </xs:restriction>
+    </xs:simpleType>
+    <!-- ====== -->
+
+    <!-- Életkor típus: 18-99 -->
+    <xs:simpleType name="EletkorTipus">
+        <xs:restriction base="xs:int">
+            <xs:minInclusive value="18"/>
+            <xs:maxInclusive value="99"/>
+        </xs:restriction>
+    </xs:simpleType>
+    <!-- ====== -->
+
+    <!-- Műszak típus: enumeráció -->
+    <xs:simpleType name="MuszakTipus">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="Délelőtt"/>
+            <xs:enumeration value="Délután"/>
+            <xs:enumeration value="Éjszaka"/>
+        </xs:restriction>
+    </xs:simpleType>
+    <!-- ====== -->
+
+    <!-- Összeg típus: pozitív egész, max 999999 Ft -->
+    <xs:simpleType name="OsszegTipus">
+        <xs:restriction base="xs:positiveInteger">
+            <xs:minInclusive value="1"/>
+            <xs:maxInclusive value="999999"/>
+        </xs:restriction>
+    </xs:simpleType>
+    <!-- ====== -->
+
+    <!-- Időtartama (hónap): 1-24 -->
+    <xs:simpleType name="IdotartamaTipus">
+        <xs:restriction base="xs:int">
+            <xs:minInclusive value="1"/>
+            <xs:maxInclusive value="24"/>
+        </xs:restriction>
+    </xs:simpleType>
+    <!-- ====== -->
+
+    <!-- Név típus: 2-100 karakter -->
+    <xs:simpleType name="NevTipus">
+        <xs:restriction base="xs:string">
+            <xs:minLength value="2"/>
+            <xs:maxLength value="100"/>
+        </xs:restriction>
+    </xs:simpleType>
+    <!-- ====== -->
+
+    <!-- Házszám típus: szám vagy szám+betű -->
+    <xs:simpleType name="HszTipus">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="[0-9]+[a-zA-Z]?"/>
+        </xs:restriction>
+    </xs:simpleType>
+    <!-- ====== -->
+
+    <!-- Cím típus: összetett (Város, Utca, Hsz) -->
+    <xs:complexType name="CimTipus">
+        <xs:sequence>
+            <xs:element name="Varos" type="NevTipus"/>
+            <xs:element name="Utca"  type="NevTipus"/>
+            <xs:element name="Hsz"   type="HszTipus"/>
+        </xs:sequence>
+    </xs:complexType>
+    <!-- ====== -->
+
+    <!-- Gyakorlat típus: összetett (Kezdete, Időtartama) -->
+    <xs:complexType name="GyakorlatTipus">
+        <xs:sequence>
+            <xs:element name="Kezdete"    type="xs:date"/>
+            <xs:element name="Idotartama" type="IdotartamaTipus"/>
+        </xs:sequence>
+    </xs:complexType>
+    <!-- ====== -->
+
+    <!-- Étterem típus -->
+    <xs:complexType name="EtteremTipus">
+        <xs:sequence>
+            <xs:element name="Nev"     type="NevTipus"/>
+            <xs:element name="Cim"     type="CimTipus"/>
+            <xs:element name="Csillag" type="CsillagTipus"/>
+        </xs:sequence>
+        <xs:attribute name="Ekod" type="EkodTipus" use="required"/>
+    </xs:complexType>
+    <!-- ====== -->
+
+    <!-- Főszakács típus -->
+    <xs:complexType name="FoszakacsTipus">
+        <xs:sequence>
+            <xs:element name="Nev"        type="NevTipus"/>
+            <xs:element name="Eletkor"    type="EletkorTipus"/>
+            <xs:element name="Vegzettseg" type="NevTipus" maxOccurs="unbounded"/>
+        </xs:sequence>
+        <xs:attribute name="Fkod" type="FkodTipus" use="required"/>
+        <xs:attribute name="E.F"  type="EkodTipus" use="required"/>
+    </xs:complexType>
+    <!-- ====== -->
+
+    <!-- Szakács típus -->
+    <xs:complexType name="SzakacsTipus">
+        <xs:sequence>
+            <xs:element name="Nev"        type="NevTipus"/>
+            <xs:element name="Reszleg"    type="NevTipus"/>
+            <xs:element name="Vegzettseg" type="NevTipus" maxOccurs="unbounded"/>
+        </xs:sequence>
+        <xs:attribute name="SZkod" type="SZkodTipus" use="required"/>
+        <xs:attribute name="E.SZ"  type="EkodTipus"  use="required"/>
+    </xs:complexType>
+    <!-- ====== -->
+
+    <!-- Gyakornok típus -->
+    <xs:complexType name="GyakornokTipus">
+        <xs:sequence>
+            <xs:element name="Nev"       type="NevTipus"/>
+            <xs:element name="Gyakorlat" type="GyakorlatTipus"/>
+            <xs:element name="Muszak"    type="MuszakTipus" maxOccurs="unbounded"/>
+        </xs:sequence>
+        <xs:attribute name="GYkod" type="GYkodTipus" use="required"/>
+        <xs:attribute name="E.GY"  type="EkodTipus"  use="required"/>
+    </xs:complexType>
+    <!-- ====== -->
+
+    <!-- Vendég típus -->
+    <xs:complexType name="VendegTipus">
+        <xs:sequence>
+            <xs:element name="Nev"     type="NevTipus"/>
+            <xs:element name="Eletkor" type="EletkorTipus"/>
+            <xs:element name="Cim"     type="CimTipus"/>
+        </xs:sequence>
+        <xs:attribute name="Vkod"  type="VkodTipus" use="required"/>
+        <xs:attribute name="E_V_V" type="EkodTipus" use="required"/>
+    </xs:complexType>
+    <!-- ====== -->
+
+    <!-- Rendelés típus (2 idegen kulcs) -->
+    <xs:complexType name="RendelesTipus">
+        <xs:sequence>
+            <xs:element name="Osszeg" type="OsszegTipus"/>
+            <xs:element name="Etel"   type="NevTipus"/>
+        </xs:sequence>
+        <xs:attribute name="E_V_V" type="VkodTipus" use="required"/>
+        <xs:attribute name="E_V_E" type="EkodTipus" use="required"/>
+    </xs:complexType>
+    <!-- ====== -->
+
+    <!-- Gyökérelem -->
+    <xs:element name="ZY7596_Vendeglatas">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="Etterem"   type="EtteremTipus"   maxOccurs="unbounded"/>
+                <xs:element name="Foszakacs" type="FoszakacsTipus" maxOccurs="unbounded"/>
+                <xs:element name="Szakacs"   type="SzakacsTipus"   maxOccurs="unbounded"/>
+                <xs:element name="Gyakornok" type="GyakornokTipus" maxOccurs="unbounded"/>
+                <xs:element name="Vendeg"    type="VendegTipus"    maxOccurs="unbounded"/>
+                <xs:element name="Rendeles"  type="RendelesTipus"  maxOccurs="unbounded"/>
+            </xs:sequence>
+        </xs:complexType>
+        <!-- ====== -->
+
+        <!-- Kulcsok es hivatkozások -->
+        <xs:key name="EtteremKulcs">
+            <xs:selector xpath="Etterem"/>
+            <xs:field xpath="@Ekod"/>
+        </xs:key>
+        <xs:key name="VendegKulcs">
+            <xs:selector xpath="Vendeg"/>
+            <xs:field xpath="@Vkod"/>
+        </xs:key>
+
+        <xs:keyref name="FoszakacsEtteremRef" refer="EtteremKulcs">
+            <xs:selector xpath="Foszakacs"/>
+            <xs:field xpath="@E.F"/>
+        </xs:keyref>
+        <xs:keyref name="SzakacsEtteremRef" refer="EtteremKulcs">
+            <xs:selector xpath="Szakacs"/>
+            <xs:field xpath="@E.SZ"/>
+        </xs:keyref>
+        <xs:keyref name="GyakornokEtteremRef" refer="EtteremKulcs">
+            <xs:selector xpath="Gyakornok"/>
+            <xs:field xpath="@E.GY"/>
+        </xs:keyref>
+        <xs:keyref name="VendegEtteremRef" refer="EtteremKulcs">
+            <xs:selector xpath="Vendeg"/>
+            <xs:field xpath="@E_V_V"/>
+        </xs:keyref>
+        <xs:keyref name="RendelesVendegRef" refer="VendegKulcs">
+            <xs:selector xpath="Rendeles"/>
+            <xs:field xpath="@E_V_V"/>
+        </xs:keyref>
+        <xs:keyref name="RendelesEtteremRef" refer="EtteremKulcs">
+            <xs:selector xpath="Rendeles"/>
+            <xs:field xpath="@E_V_E"/>
+        </xs:keyref>
+    </xs:element>
+
+</xs:schema>

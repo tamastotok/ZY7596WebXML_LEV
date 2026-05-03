@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ZY7596_orarend>
+
+    <ora id="01" tipus="előadás">
+        <kurzus>Oktatás és gamifikáció</kurzus>
+        <idopont>
+            <nap>péntek</nap>
+            <tol>13:30</tol>
+            <ig>17:30</ig>
+        </idopont>
+        <helyszin>Informatikaterem_124</helyszin>
+        <oktato>Perlaki Attila</oktato>
+        <szak>Programtervező informatikus</szak>
+    </ora>
+
+    <ora id="02" tipus="online">
+        <kurzus>Alkalmazások fejlesztése projeckt labor II.</kurzus>
+        <idopont>
+            <nap>szombat</nap>
+            <tol>13:30</tol>
+            <ig>17:30</ig>
+        </idopont>
+        <helyszin>Online</helyszin>
+        <oktato>Dr. Godó Zoltán Attila</oktato>
+        <szak>Programtervező informatikus</szak>
+    </ora>
+
+    <ora id="03" tipus="online">
+        <kurzus>Számításelmélet</kurzus>
+        <idopont>
+            <nap>szombat</nap>
+            <tol>09:00</tol>
+            <ig>15:25</ig>
+        </idopont>
+        <helyszin>Online</helyszin>
+        <oktato>Dr. Veres Laura</oktato>
+        <szak>Programtervező informatikus</szak>
+    </ora>
+
+    <ora id="04" tipus="előadás">
+        <kurzus>Valószínűségszámítés és statisztika</kurzus>
+        <idopont>
+            <nap>péntek</nap>
+            <tol>13:30</tol>
+            <ig>17:30</ig>
+        </idopont>
+        <helyszin>Tanterem_116</helyszin>
+        <oktato>Kucsinka Katalin</oktato>
+        <szak>Programtervező informatikus</szak>
+    </ora>
+
+    <ora id="05" tipus="online">
+        <kurzus>Oktatás és gamifikáció</kurzus>
+        <idopont>
+            <nap>szombat</nap>
+            <tol>09:00</tol>
+            <ig>12:55</ig>
+        </idopont>
+        <helyszin>Online</helyszin>
+        <oktato>Perlaki Attila</oktato>
+        <szak>Programtervező informatikus</szak>
+    </ora>
+
+    <ora id="06" tipus="online">
+        <kurzus>Komputergrafika és képfeldolgozás</kurzus>
+        <idopont>
+            <nap>péntek</nap>
+            <tol>13:30</tol>
+            <ig>17:30</ig>
+        </idopont>
+        <helyszin>Online</helyszin>
+        <oktato>Dr. Mileff Péter</oktato>
+        <szak>Programtervező informatikus</szak>
+    </ora>
+
+    <ora id="07" tipus="online">
+        <kurzus>Alkalmazások fejlesztése projeckt labor II.</kurzus>
+        <idopont>
+            <nap>szombat</nap>
+            <tol>09:00</tol>
+            <ig>12:55</ig>
+        </idopont>
+        <helyszin>Online</helyszin>
+        <oktato>Dr. Godó Zoltán Attila</oktato>
+        <szak>Programtervező informatikus</szak>
+    </ora>
+
+    <ora id="08" tipus="online">
+        <kurzus>Fordítóprogramok</kurzus>
+        <idopont>
+            <nap>péntek</nap>
+            <tol>13:30</tol>
+            <ig>17:30</ig>
+        </idopont>
+        <helyszin>Online</helyszin>
+        <oktato>Dr. Túri József Attila</oktato>
+        <szak>Programtervező informatikus</szak>
+    </ora>
+
+    <ora id="09" tipus="előadás">
+        <kurzus>Webkönyvtárak</kurzus>
+        <idopont>
+            <nap>péntek</nap>
+            <tol>13:30</tol>
+            <ig>17:30</ig>
+        </idopont>
+        <helyszin>Informatikaterem_124</helyszin>
+        <oktato>Dr. Bednarik László</oktato>
+        <szak>Programtervező informatikus</szak>
+    </ora>
+
+    <ora id="10" tipus="előadás">
+        <kurzus>Valószínűségszámítés és statisztika</kurzus>
+        <idopont>
+            <nap>péntek</nap>
+            <tol>13:30</tol>
+            <ig>17:30</ig>
+        </idopont>
+        <helyszin>Tanterem_130</helyszin>
+        <oktato>Kucsinka Katalin</oktato>
+        <szak>Programtervező informatikus</szak>
+    </ora>
+
+    <ora id="11" tipus="online">
+        <kurzus>Szoftverjog és biztonságtechnika</kurzus>
+        <idopont>
+            <nap>szombat</nap>
+            <tol>09:00</tol>
+            <ig>12:55</ig>
+        </idopont>
+        <helyszin>Online</helyszin>
+        <oktato>Dr. Mileff Péter</oktato>
+        <szak>Programtervező informatikus</szak>
+    </ora>
+
+    <ora id="12" tipus="online">
+        <kurzus>Fordítóprogramok</kurzus>
+        <idopont>
+            <nap>péntek</nap>
+            <tol>13:30</tol>
+            <ig>17:30</ig>
+        </idopont>
+        <helyszin>Online</helyszin>
+        <oktato>Dr. Túri József Attila</oktato>
+        <szak>Programtervező informatikus</szak>
+    </ora>
+
+    <ora id="13" tipus="online">
+        <kurzus>Szoftverjog és biztonságtechnika</kurzus>
+        <idopont>
+            <nap>szombat</nap>
+            <tol>08:55</tol>
+            <ig>12:55</ig>
+        </idopont>
+        <helyszin>Online</helyszin>
+        <oktato>Dr. Mileff Péter</oktato>
+        <szak>Programtervező informatikus</szak>
+    </ora>
+
+    <ora id="14" tipus="online">
+        <kurzus>Hálózati architektúrák és protokollok</kurzus>
+        <idopont>
+            <nap>szombat</nap>
+            <tol>13:30</tol>
+            <ig>17:30</ig>
+        </idopont>
+        <helyszin>Online</helyszin>
+        <oktato>Dr. Mileff Péter</oktato>
+        <szak>Programtervező informatikus</szak>
+    </ora>
+
+    <ora id="15" tipus="online">
+        <kurzus>Komputergrafika és képfeldolgozás</kurzus>
+        <idopont>
+            <nap>péntek</nap>
+            <tol>13:30</tol>
+            <ig>17:30</ig>
+        </idopont>
+        <helyszin>Online</helyszin>
+        <oktato>Dr. Mileff Péter</oktato>
+        <szak>Programtervező informatikus</szak>
+    </ora>
+
+    <ora id="16" tipus="-">
+        <kurzus>Oktatás és gamifikáció</kurzus>
+        <idopont>
+            <nap>szombat</nap>
+            <tol>09:00</tol>
+            <ig>12:55</ig>
+        </idopont>
+        <helyszin>-</helyszin>
+        <oktato>Perlaki Attila</oktato>
+        <szak>Programtervező informatikus</szak>
+    </ora>
+
+    <ora id="17" tipus="előadás">
+        <kurzus>Valószínűségszámítés és statisztika</kurzus>
+        <idopont>
+            <nap>péntek</nap>
+            <tol>09:00</tol>
+            <ig>12:55</ig>
+        </idopont>
+        <helyszin>-</helyszin>
+        <oktato>Kucsinka Katalin</oktato>
+        <szak>Programtervező informatikus</szak>
+    </ora>
+
+    <ora id="18" tipus="-">
+        <kurzus>Oktatás és gamifikáció</kurzus>
+        <idopont>
+            <nap>péntek</nap>
+            <tol>13:30</tol>
+            <ig>17:30</ig>
+        </idopont>
+        <helyszin>-</helyszin>
+        <oktato>Perlaki Attila</oktato>
+        <szak>Programtervező informatikus</szak>
+    </ora>
+
+    <ora id="19" tipus="online">
+        <kurzus>Hálózati architektúrák és protokollok</kurzus>
+        <idopont>
+            <nap>szombat</nap>
+            <tol>09:00</tol>
+            <ig>12:55</ig>
+        </idopont>
+        <helyszin>Online</helyszin>
+        <oktato>Dr. Mileff Péter</oktato>
+        <szak>Programtervező informatikus</szak>
+    </ora>
+
+    <ora id="20" tipus="előadás">
+        <kurzus>Webkönyvtárak</kurzus>
+        <idopont>
+            <nap>péntek</nap>
+            <tol>09:00</tol>
+            <ig>12:55</ig>
+        </idopont>
+        <helyszin>-</helyszin>
+        <oktato>Dr. Bednarik László</oktato>
+        <szak>Programtervező informatikus</szak>
+    </ora>
+
+    <ora id="21" tipus="előadás">
+        <kurzus>Valószínűségszámítés és statisztika</kurzus>
+        <idopont>
+            <nap>péntek</nap>
+            <tol>13:30</tol>
+            <ig>17:30</ig>
+        </idopont>
+        <helyszin>-</helyszin>
+        <oktato>Kucsinka Katalin</oktato>
+        <szak>Programtervező informatikus</szak>
+    </ora>
+
+    <ora id="22" tipus="online">
+        <kurzus>Számításelmélet</kurzus>
+        <idopont>
+            <nap>szombat</nap>
+            <tol>09:00</tol>
+            <ig>10:25</ig>
+        </idopont>
+        <helyszin>Online</helyszin>
+        <oktato>Dr. Veres Laura</oktato>
+        <szak>Programtervező informatikus</szak>
+    </ora>
+
+</ZY7596_orarend>

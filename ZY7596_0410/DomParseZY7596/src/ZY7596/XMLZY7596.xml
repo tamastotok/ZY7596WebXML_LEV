@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ZY7596_Vendeglatas>
+
+    <!-- Étterem -->
+    <Etterem Ekod="E001">
+        <Nev>Gundel Étterem</Nev>
+        <Cim>
+            <Varos>Budapest</Varos>
+            <Utca>Gundel Károly út</Utca>
+            <Hsz>4</Hsz>
+        </Cim>
+        <Csillag>5</Csillag>
+    </Etterem>
+
+    <Etterem Ekod="E002">
+        <Nev>Onyx Étterem</Nev>
+        <Cim>
+            <Varos>Budapest</Varos>
+            <Utca>Vörösmarty tér</Utca>
+            <Hsz>7</Hsz>
+        </Cim>
+        <Csillag>5</Csillag>
+    </Etterem>
+
+    <Etterem Ekod="E003">
+        <Nev>Halászbástya</Nev>
+        <Cim>
+            <Varos>Szeged</Varos>
+            <Utca>Roosevelt tér</Utca>
+            <Hsz>14</Hsz>
+        </Cim>
+        <Csillag>4</Csillag>
+    </Etterem>
+    <!-- ====== -->
+
+    <!-- Főszakács -->
+    <Foszakacs Fkod="F001" E.F="E001">
+        <Nev>Kovács János</Nev>
+        <Eletkor>45</Eletkor>
+        <Vegzettseg>Mesterszakács</Vegzettseg>
+        <Vegzettseg>Cukrász</Vegzettseg>
+    </Foszakacs>
+
+    <Foszakacs Fkod="F002" E.F="E002">
+        <Nev>Nagy Péter</Nev>
+        <Eletkor>52</Eletkor>
+        <Vegzettseg>Mesterszakács</Vegzettseg>
+    </Foszakacs>
+
+    <Foszakacs Fkod="F003" E.F="E003">
+        <Nev>Tóth Éva</Nev>
+        <Eletkor>38</Eletkor>
+        <Vegzettseg>Mesterszakács</Vegzettseg>
+        <Vegzettseg>Kereskedelmi diploma</Vegzettseg>
+    </Foszakacs>
+    <!-- ====== -->
+
+    <!-- Szakács -->
+    <Szakacs SZkod="SZ001" E.SZ="E001">
+        <Nev>Szabó László</Nev>
+        <Reszleg>Hideg konyha</Reszleg>
+        <Vegzettseg>Szakács</Vegzettseg>
+    </Szakacs>
+
+    <Szakacs SZkod="SZ002" E.SZ="E001">
+        <Nev>Horváth Anna</Nev>
+        <Reszleg>Meleg konyha</Reszleg>
+        <Vegzettseg>Szakács</Vegzettseg>
+        <Vegzettseg>Cukrász</Vegzettseg>
+    </Szakacs>
+
+    <Szakacs SZkod="SZ003" E.SZ="E002">
+        <Nev>Varga Béla</Nev>
+        <Reszleg>Grill</Reszleg>
+        <Vegzettseg>Szakács</Vegzettseg>
+    </Szakacs>
+    <!-- ====== -->
+
+    <!-- Gyakornok -->
+    <Gyakornok GYkod="GY001" E.GY="E001">
+        <Nev>Kis Ádám</Nev>
+        <Gyakorlat>
+            <Kezdete>2024-09-01</Kezdete>
+            <Idotartama>6</Idotartama>
+        </Gyakorlat>
+        <Muszak>Délelőtt</Muszak>
+        <Muszak>Délután</Muszak>
+    </Gyakornok>
+
+    <Gyakornok GYkod="GY002" E.GY="E002">
+        <Nev>Molnár Réka</Nev>
+        <Gyakorlat>
+            <Kezdete>2024-10-15</Kezdete>
+            <Idotartama>4</Idotartama>
+        </Gyakorlat>
+        <Muszak>Délután</Muszak>
+    </Gyakornok>
+
+    <Gyakornok GYkod="GY003" E.GY="E003">
+        <Nev>Farkas Tamás</Nev>
+        <Gyakorlat>
+            <Kezdete>2025-01-10</Kezdete>
+            <Idotartama>3</Idotartama>
+        </Gyakorlat>
+        <Muszak>Délelőtt</Muszak>
+        <Muszak>Éjszaka</Muszak>
+    </Gyakornok>
+    <!-- ====== -->
+
+    <!-- Vendég -->
+    <Vendeg Vkod="V001" E_V_V="E001">
+        <Nev>Balogh Krisztina</Nev>
+        <Eletkor>34</Eletkor>
+        <Cim>
+            <Varos>Budapest</Varos>
+            <Utca>Andrássy út</Utca>
+            <Hsz>22</Hsz>
+        </Cim>
+    </Vendeg>
+
+    <Vendeg Vkod="V002" E_V_V="E002">
+        <Nev>Lakatos Gábor</Nev>
+        <Eletkor>41</Eletkor>
+        <Cim>
+            <Varos>Debrecen</Varos>
+            <Utca>Piac utca</Utca>
+            <Hsz>15</Hsz>
+        </Cim>
+    </Vendeg>
+
+    <Vendeg Vkod="V003" E_V_V="E001">
+        <Nev>Papp Ildikó</Nev>
+        <Eletkor>28</Eletkor>
+        <Cim>
+            <Varos>Szeged</Varos>
+            <Utca>Tisza Lajos krt</Utca>
+            <Hsz>87</Hsz>
+        </Cim>
+    </Vendeg>
+    <!-- ====== -->
+
+    <!-- Rendelés -->
+    <Rendeles E_V_V="V001" E_V_E="E001">
+        <Osszeg>15500</Osszeg>
+        <Etel>Gulyásleves</Etel>
+    </Rendeles>
+
+    <Rendeles E_V_V="V002" E_V_E="E002">
+        <Osszeg>28900</Osszeg>
+        <Etel>Jókai bableves</Etel>
+    </Rendeles>
+
+    <Rendeles E_V_V="V003" E_V_E="E001">
+        <Osszeg>9800</Osszeg>
+        <Etel>Töltött káposzta</Etel>
+    </Rendeles>
+
+    <Rendeles E_V_V="V001" E_V_E="E003">
+        <Osszeg>12300</Osszeg>
+        <Etel>Halászlé</Etel>
+    </Rendeles>
+
+</ZY7596_Vendeglatas>
