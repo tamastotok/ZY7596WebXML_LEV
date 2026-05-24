@@ -1,0 +1,288 @@
+[
+  {
+    "_id": "01",
+    "_tipus": "előadás",
+    "kurzus": "Oktatás és gamifikáció",
+    "idopont": {
+      "nap": "péntek",
+      "tol": "13:30",
+      "ig": "17:30"
+    },
+    "helyszin": "Informatikaterem_124",
+    "oktato": "Perlaki Attila",
+    "szak": "Programtervező informatikus"
+  },
+  {
+    "_id": "02",
+    "_tipus": "online",
+    "kurzus": "Alkalmazások fejlesztése projeckt labor II.",
+    "idopont": {
+      "nap": "szombat",
+      "tol": "13:30",
+      "ig": "17:30"
+    },
+    "helyszin": "Online",
+    "oktato": "Dr. Godó Zoltán Attila",
+    "szak": "Programtervező informatikus"
+  },
+  {
+    "_id": "03",
+    "_tipus": "online",
+    "kurzus": "Számításelmélet",
+    "idopont": {
+      "nap": "szombat",
+      "tol": "09:00",
+      "ig": "15:25"
+    },
+    "helyszin": "Online",
+    "oktato": "Dr. Veres Laura",
+    "szak": "Programtervező informatikus"
+  },
+  {
+    "_id": "04",
+    "_tipus": "előadás",
+    "kurzus": "Valószínűségszámítés és statisztika",
+    "idopont": {
+      "nap": "péntek",
+      "tol": "13:30",
+      "ig": "17:30"
+    },
+    "helyszin": "Tanterem_116",
+    "oktato": "Kucsinka Katalin",
+    "szak": "Programtervező informatikus"
+  },
+  {
+    "_id": "05",
+    "_tipus": "online",
+    "kurzus": "Oktatás és gamifikáció",
+    "idopont": {
+      "nap": "szombat",
+      "tol": "09:00",
+      "ig": "12:55"
+    },
+    "helyszin": "Online",
+    "oktato": "Perlaki Attila",
+    "szak": "Programtervező informatikus"
+  },
+  {
+    "_id": "06",
+    "_tipus": "online",
+    "kurzus": "Komputergrafika és képfeldolgozás",
+    "idopont": {
+      "nap": "péntek",
+      "tol": "13:30",
+      "ig": "17:30"
+    },
+    "helyszin": "Online",
+    "oktato": "Dr. Mileff Péter",
+    "szak": "Programtervező informatikus"
+  },
+  {
+    "_id": "07",
+    "_tipus": "online",
+    "kurzus": "Alkalmazások fejlesztése projeckt labor II.",
+    "idopont": {
+      "nap": "szombat",
+      "tol": "09:00",
+      "ig": "12:55"
+    },
+    "helyszin": "Online",
+    "oktato": "Dr. Godó Zoltán Attila",
+    "szak": "Programtervező informatikus"
+  },
+  {
+    "_id": "08",
+    "_tipus": "online",
+    "kurzus": "Fordítóprogramok",
+    "idopont": {
+      "nap": "péntek",
+      "tol": "13:30",
+      "ig": "17:30"
+    },
+    "helyszin": "Online",
+    "oktato": "Dr. Túri József Attila",
+    "szak": "Programtervező informatikus"
+  },
+  {
+    "_id": "09",
+    "_tipus": "előadás",
+    "kurzus": "Webkönyvtárak",
+    "idopont": {
+      "nap": "péntek",
+      "tol": "13:30",
+      "ig": "17:30"
+    },
+    "helyszin": "Informatikaterem_124",
+    "oktato": "Dr. Bednarik László",
+    "szak": "Programtervező informatikus"
+  },
+  {
+    "_id": "10",
+    "_tipus": "előadás",
+    "kurzus": "Valószínűségszámítés és statisztika",
+    "idopont": {
+      "nap": "péntek",
+      "tol": "13:30",
+      "ig": "17:30"
+    },
+    "helyszin": "Tanterem_130",
+    "oktato": "Kucsinka Katalin",
+    "szak": "Programtervező informatikus"
+  },
+  {
+    "_id": "11",
+    "_tipus": "online",
+    "kurzus": "Szoftverjog és biztonságtechnika",
+    "idopont": {
+      "nap": "szombat",
+      "tol": "09:00",
+      "ig": "12:55"
+    },
+    "helyszin": "Online",
+    "oktato": "Dr. Mileff Péter",
+    "szak": "Programtervező informatikus"
+  },
+  {
+    "_id": "12",
+    "_tipus": "online",
+    "kurzus": "Fordítóprogramok",
+    "idopont": {
+      "nap": "péntek",
+      "tol": "13:30",
+      "ig": "17:30"
+    },
+    "helyszin": "Online",
+    "oktato": "Dr. Túri József Attila",
+    "szak": "Programtervező informatikus"
+  },
+  {
+    "_id": "13",
+    "_tipus": "online",
+    "kurzus": "Szoftverjog és biztonságtechnika",
+    "idopont": {
+      "nap": "szombat",
+      "tol": "08:55",
+      "ig": "12:55"
+    },
+    "helyszin": "Online",
+    "oktato": "Dr. Mileff Péter",
+    "szak": "Programtervező informatikus"
+  },
+  {
+    "_id": "14",
+    "_tipus": "online",
+    "kurzus": "Hálózati architektúrák és protokollok",
+    "idopont": {
+      "nap": "szombat",
+      "tol": "13:30",
+      "ig": "17:30"
+    },
+    "helyszin": "Online",
+    "oktato": "Dr. Mileff Péter",
+    "szak": "Programtervező informatikus"
+  },
+  {
+    "_id": "15",
+    "_tipus": "online",
+    "kurzus": "Komputergrafika és képfeldolgozás",
+    "idopont": {
+      "nap": "péntek",
+      "tol": "13:30",
+      "ig": "17:30"
+    },
+    "helyszin": "Online",
+    "oktato": "Dr. Mileff Péter",
+    "szak": "Programtervező informatikus"
+  },
+  {
+    "_id": "16",
+    "_tipus": "-",
+    "kurzus": "Oktatás és gamifikáció",
+    "idopont": {
+      "nap": "szombat",
+      "tol": "09:00",
+      "ig": "12:55"
+    },
+    "helyszin": "-",
+    "oktato": "Perlaki Attila",
+    "szak": "Programtervező informatikus"
+  },
+  {
+    "_id": "17",
+    "_tipus": "előadás",
+    "kurzus": "Valószínűségszámítés és statisztika",
+    "idopont": {
+      "nap": "péntek",
+      "tol": "09:00",
+      "ig": "12:55"
+    },
+    "helyszin": "-",
+    "oktato": "Kucsinka Katalin",
+    "szak": "Programtervező informatikus"
+  },
+  {
+    "_id": "18",
+    "_tipus": "-",
+    "kurzus": "Oktatás és gamifikáció",
+    "idopont": {
+      "nap": "péntek",
+      "tol": "13:30",
+      "ig": "17:30"
+    },
+    "helyszin": "-",
+    "oktato": "Perlaki Attila",
+    "szak": "Programtervező informatikus"
+  },
+  {
+    "_id": "19",
+    "_tipus": "online",
+    "kurzus": "Hálózati architektúrák és protokollok",
+    "idopont": {
+      "nap": "szombat",
+      "tol": "09:00",
+      "ig": "12:55"
+    },
+    "helyszin": "Online",
+    "oktato": "Dr. Mileff Péter",
+    "szak": "Programtervező informatikus"
+  },
+  {
+    "_id": "20",
+    "_tipus": "előadás",
+    "kurzus": "Webkönyvtárak",
+    "idopont": {
+      "nap": "péntek",
+      "tol": "09:00",
+      "ig": "12:55"
+    },
+    "helyszin": "-",
+    "oktato": "Dr. Bednarik László",
+    "szak": "Programtervező informatikus"
+  },
+  {
+    "_id": "21",
+    "_tipus": "előadás",
+    "kurzus": "Valószínűségszámítés és statisztika",
+    "idopont": {
+      "nap": "péntek",
+      "tol": "13:30",
+      "ig": "17:30"
+    },
+    "helyszin": "-",
+    "oktato": "Kucsinka Katalin",
+    "szak": "Programtervező informatikus"
+  },
+  {
+    "_id": "22",
+    "_tipus": "online",
+    "kurzus": "Számításelmélet",
+    "idopont": {
+      "nap": "szombat",
+      "tol": "09:00",
+      "ig": "10:25"
+    },
+    "helyszin": "Online",
+    "oktato": "Dr. Veres Laura",
+    "szak": "Programtervező informatikus"
+  }
+]

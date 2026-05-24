@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Órarend ZY7596</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f9f9f9;
+        }
+        h1 {
+            color: #333;
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 10px;
+        }
+        .ora-blokk {
+            background-color: #ffffff;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            padding: 15px;
+            margin-bottom: 15px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            line-height: 1.6;
+        }
+        .vonal {
+            border-top: 1px dashed #bbb;
+            margin-top: 10px;
+            padding-top: 10px;
+        }
+        .error {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Órarend (ZY7596)</h1>
+<div id="orarend-kontener">Betöltés...</div>
+
+<script>
+    fetch('orarendZY7596.json')
+        .then(response => {
+            if (!response.ok) {
+                throw new Error("Nem sikerült beolvasni a JSON fájlt!");
+            }
+            return response.json();
+        })
+        .then(data => {
+            const kontener = document.getElementById('orarend-kontener');
+            kontener.innerHTML = '';
+
+            let orarendTomb = Array.isArray(data) ? data : [];
+
+            if (!Array.isArray(data)) {
+                if (data.orarendZY7596 && Array.isArray(data.orarendZY7596.ora)) {
+                    orarendTomb = data.orarendZY7596.ora;
+                } else if (Array.isArray(data.ora)) {
+                    orarendTomb = data.ora;
+                }
+            }
+
+            if (orarendTomb.length === 0) {
+                kontener.innerHTML = "<p>Nem találhatóak óra adatok.</p>";
+                return;
+            }
+
+            orarendTomb.forEach((ora, index) => {
+                const blokkDiv = document.createElement('div');
+                blokkDiv.className = 'ora-blokk';
+
+                let tartalom = `<strong>[ Óra #${index + 1} ]</strong><br>`;
+                tartalom += `_id: ${ora._id || 'Nincs'}<br>`;
+                tartalom += `_tipus: ${ora._tipus || 'Nincs'}<br>`;
+                tartalom += `kurzus: ${ora.kurzus || 'Nincs'}<br>`;
+
+                if (ora.idopont) {
+                    tartalom += `idopont_nap: ${ora.idopont.nap || 'Nincs'}<br>`;
+                    tartalom += `idopont_tol: ${ora.idopont.tol || 'Nincs'}<br>`;
+                    tartalom += `idopont_ig: ${ora.idopont.ig || 'Nincs'}<br>`;
+                } else {
+                    tartalom += `idopont: Nincs megadva<br>`;
+                }
+
+                tartalom += `helyszin: ${ora.helyszin || 'Nincs'}<br>`;
+                tartalom += `oktato: ${ora.oktato || 'Nincs'}<br>`;
+                tartalom += `szak: ${ora.szak || 'Nincs'}<br>`;
+
+                blokkDiv.innerHTML = tartalom;
+                kontener.appendChild(blokkDiv);
+            });
+        })
+        .catch(error => {
+            console.error("Hiba:", error);
+            document.getElementById('orarend-kontener').innerHTML =
+                `<p class="error">Hiba történt az adatok feldolgozásakor: ${error.message}</p>`;
+        });
+</script>
+</body>
+</html>

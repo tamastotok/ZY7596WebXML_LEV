@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<class xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <hallgato id="01">
+        <keresztnev>Péter</keresztnev>
+        <vezeteknev>Kovács</vezeteknev>
+        <becenev>Peti</becenev>
+        <kor>21</kor>
+    </hallgato>
+
+    <hallgato id="02">
+        <keresztnev>Anna</keresztnev>
+        <vezeteknev>Nagy</vezeteknev>
+        <becenev>Anni</becenev>
+        <kor>22</kor>
+    </hallgato>
+
+    <hallgato id="03">
+        <keresztnev>Gábor</keresztnev>
+        <vezeteknev>Kiss</vezeteknev>
+        <becenev>Gabi</becenev>
+        <kor>20</kor>
+    </hallgato>
+</class>
